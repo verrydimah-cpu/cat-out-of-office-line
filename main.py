@@ -1,15 +1,16 @@
 """Cat's Out-of-Office: write the cat's one-line auto-reply.
 
-The winning line came out of a 24-candidate internal tournament
-(see README.md). It is fixed text, so every run is byte-identical.
+The winning line came out of a 24-candidate internal tournament,
+then a revision round that attacked its generic beats (see
+README.md). It is fixed text, so every run is byte-identical.
 """
 
 import os
 
 LINE = (
-    "Out of office: my human's on vacation, so as acting manager "
-    "I've demoted the dog, promoted the sunbeam, and scheduled a nap "
-    "over your deadline."
+    "Out of office: my servant's on vacation. I've promoted my "
+    "cardboard box to corner office, demoted the dog to doormat, and "
+    "booked a nap on your deadline."
 )
 
 
