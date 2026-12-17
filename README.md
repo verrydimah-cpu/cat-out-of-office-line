@@ -43,8 +43,26 @@ open with an explicit "Out of office:" so it reads instantly as an
 auto-reply, then to sharpen the payoff from "scheduled my nap" to
 "scheduled a nap over your deadline".
 
+A later revision round critiqued that line honestly: "my human" and
+"acting manager" were familiar office-parody throat-clearing, and
+"promoted the sunbeam" was abstract — nothing you can picture. Eight to
+ten fresh variants attacked those weaknesses (the empty bowl as the only
+urgent matter, 3 a.m. zoomies office hours, the deadline filed under a
+nap or sat on at the keyboard, the dog demoted to doormat), and each was
+run pairwise against the incumbent. The winner keeps the three-decision
+escalation but makes every beat visual and more feline: the owner is
+demoted to "my servant", the cardboard box is promoted to corner
+office, the dog to doormat, and the nap lands physically *on* the
+sender's deadline.
+
+A second pass, read aloud, compressed it further: the dragging
+", so I've" became a full stop, so the cat issues its decrees in two
+clipped sentences; "the cardboard box" became "my cardboard box"
+(possessive, as cats are); and "scheduled a nap" became "booked a nap"
+— shorter, and it steals the meeting-booking verb for the payoff.
+
 Winning line:
 
-> Out of office: my human's on vacation, so as acting manager I've
-> demoted the dog, promoted the sunbeam, and scheduled a nap over your
-> deadline.
+> Out of office: my servant's on vacation. I've promoted my
+> cardboard box to corner office, demoted the dog to doormat, and
+> booked a nap on your deadline.
